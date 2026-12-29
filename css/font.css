@@ -1,0 +1,19 @@
+    @font-face {
+        font-family: "AkazukiPOP";
+        src: url(font/AkazukiPOP.otf);
+    }
+
+    @font-face {
+        font-family: "FGMediumHankaku";
+        src: url(font/FGMediumHankaku.ttf);
+    }
+
+    @font-face {
+        font-family: "NotoSansJP-Medium";
+        src: url(font/NotoSansJP-Medium.ttf);
+    }
+
+    @font-face {
+        font-family: "YujiMai";
+        src: url(font/YujiMai-Regular.ttf);
+    }
